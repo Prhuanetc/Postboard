@@ -56,7 +56,7 @@ export async function ler(chave, respeitarTTL = true) {
         console.log(`[cache] '${chave}' expirado (${Math.round(idade/1000)}s atrás)`);
         return null; // Dado expirado — tratar como inexistente
       }
-          }
+    }
  
     return item.dados;
   } catch (e) {

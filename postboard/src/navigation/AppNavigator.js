@@ -7,6 +7,7 @@ import { Text } from 'react-native';
 import FeedScreen       from '../screens/FeedScreen';
 import DetalhesScreen   from '../screens/DetalhesScreen';
 import FormularioScreen from '../screens/FormularioScreen';
+import SobreScreen from '../screens/SobreScreen';
  
 // Cria as instâncias dos navegadores
 const Stack = createNativeStackNavigator();
@@ -18,9 +19,9 @@ function FeedStack() {
   return (
     <Stack.Navigator
       screenOptions={{
-        headerStyle: { backgroundColor: '#1e3a5f' },
+        headerStyle: { backgroundColor: '#064e3b' },
         headerTintColor: '#ffffff',
-        headerTitleStyle: { fontWeight: 'bold' },
+        headerTitleStyle: { fontWeight: 'bold', color: '#d1fae5' },
       }}
     >
       <Stack.Screen
@@ -33,6 +34,11 @@ function FeedStack() {
         component={DetalhesScreen}
         options={{ title: 'Detalhes do Post' }}
       />
+      <Stack.Screen
+        name="Sobre"
+        component={SobreScreen}
+        options={{ title: 'Informações sobre o site' }}
+      />
     </Stack.Navigator>
   );
 }
@@ -44,8 +50,7 @@ export default function AppNavigator() {
     <Tab.Navigator
       screenOptions={({ route }) => ({
         headerShown: false,   // O Stack já mostra o header
-        tabBarActiveTintColor: '#1a56db',
-        tabBarShowLabel: false,
+        tabBarActiveTintColor: '#059669',
         tabBarInactiveTintColor: '#9ca3af',
         tabBarStyle: {
           backgroundColor: '#ffffff',
@@ -81,6 +86,5 @@ export default function AppNavigator() {
         }}
       />
     </Tab.Navigator>
-    
   );
 }

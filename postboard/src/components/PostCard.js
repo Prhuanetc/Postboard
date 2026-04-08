@@ -59,7 +59,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#e8f0fe',
     borderRadius: 6,
     paddingHorizontal: 8,
-        paddingVertical: 3,
+    paddingVertical: 3,
     marginTop: 2,
   },
   badgeTexto: {

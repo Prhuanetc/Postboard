@@ -24,7 +24,7 @@ export default function EmptyState({
           <Text style={styles.textoBotao}>{textoBotao}</Text>
         </TouchableOpacity>
       )}
-        </View>
+    </View>
   );
 }
  

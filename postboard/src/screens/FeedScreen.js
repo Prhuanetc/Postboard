@@ -57,7 +57,7 @@ export default function FeedScreen({ navigation }) {
  
     } catch (e) {
       // 3. API falhou — tenta cache antigo (mesmo expirado)
-            const cacheAntigo = await lerMesmoExpirado(CHAVES.POSTS);
+      const cacheAntigo = await lerMesmoExpirado(CHAVES.POSTS);
       if (cacheAntigo) {
         setPosts(cacheAntigo);
         setFonteOffline(true);
@@ -125,7 +125,7 @@ export default function FeedScreen({ navigation }) {
         }
         refreshControl={
           <RefreshControl
-                      refreshing={refreshing}
+            refreshing={refreshing}
             onRefresh={onRefresh}
             colors={['#1a56db']}
             tintColor="#1a56db"

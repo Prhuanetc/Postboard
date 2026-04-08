@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "PostBoard",
+    "name": "postboard",
     "slug": "postboard",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -16,11 +16,13 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#1a56db"
-      },
-      "package": "com.estudante.postboard"
+      }
     },
     "ios": {
-      "bundleIdentifier": "com.estudante.postboard"
+      "supportsTablet": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
     }
   }
 }

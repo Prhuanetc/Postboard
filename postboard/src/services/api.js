@@ -1,4 +1,4 @@
-// URL base da API — altere aqui se mudar de servidor
+// URL base da API 
 const BASE_URL = 'https://jsonplaceholder.typicode.com';
  
 // ─── Função auxiliar interna ────────────────────────────────
@@ -48,7 +48,7 @@ export async function atualizarPost(id, dados) {
   return requisicao(`/posts/${id}`, {
     method: 'PUT',
     body: JSON.stringify(dados),
-      });
+  });
 }
  
 // Remove um post
